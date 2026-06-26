@@ -17,6 +17,9 @@ function New-OrReplaceDirectorySymlink {
     if (Test-Path -LiteralPath $Path) {
         $item = Get-Item -LiteralPath $Path -Force
         if ($item.LinkType -eq "SymbolicLink" -or $item.Attributes.HasFlag([IO.FileAttributes]::ReparsePoint)) {
+            if ($item.Target -eq $Target) {
+                return
+            }
             Remove-Item -LiteralPath $Path -Force
         }
         else {
