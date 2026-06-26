@@ -47,4 +47,8 @@ New-OrReplaceDirectorySymlink `
     -Path (Join-Path $gameRoot "Data\Projects\$module") `
     -Target (Join-Path $repoRoot "Projects\$module")
 
+New-OrReplaceDirectorySymlink `
+    -Path (Join-Path $gameRoot "Data\Editor\Mods\$module") `
+    -Target (Join-Path $repoRoot "Editor\Mods\$module")
+
 Write-Host "Linked $module into $gameRoot\Data"
