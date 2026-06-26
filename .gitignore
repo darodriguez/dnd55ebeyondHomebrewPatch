@@ -1,0 +1,39 @@
+# Packaged mod artifacts
+*.pak
+*.zip
+*.7z
+
+# BG3 Toolkit / build output and staging folders
+Build/
+Builds/
+bin/
+obj/
+Output/
+Outputs/
+Dist/
+dist/
+Generated/Public/
+Generated/Mods/
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+.cache/
+Temp/
+tmp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+.idea/
+
+# Local-only helper overrides
+*.donotcommit.*
+*.local.*
