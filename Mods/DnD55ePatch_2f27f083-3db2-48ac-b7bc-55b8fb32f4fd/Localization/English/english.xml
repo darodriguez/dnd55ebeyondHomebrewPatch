@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <content contentuid="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1">Arcane Battlesense</content>
+  <content contentuid="h2eab4b7aga937g4a75ga165gf03c28764752" version="1">Arcane Battlesense</content>
+  <content contentuid="he8021664ge7acg467fga20ega3a5817baa0d" version="1">Arcane Battlesense (Intelligence)</content>
+  <content contentuid="h976bdee3gc0a6g422dgbb0fgc59ccfb60a17" version="1">Arcane Battlesense (Wisdom)</content>
+  <content contentuid="h80bf7064g4fd3g4395g98bbg66b550805333" version="1">Arcane Battlesense (Charisma)</content>
+  <content contentuid="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1">Choose a damage type. For 10 turns, your non-two-handed melee weapon attacks use your chosen spellcasting ability for Attack Rolls and Damage Rolls instead of Strength or Dexterity. At character levels 5 and 11, those attacks deal an additional +1 and +2 damage of the chosen type.</content>
+  <content contentuid="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1">Arcane Battlesense: Weapon Damage</content>
+  <content contentuid="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1">Arcane Battlesense: Fire</content>
+  <content contentuid="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1">Arcane Battlesense: Cold</content>
+  <content contentuid="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1">Arcane Battlesense: Lightning</content>
+  <content contentuid="h79a73792g2ed4g440cg9daag219da249cced" version="1">For 10 turns, your non-two-handed melee weapon attacks use your chosen spellcasting ability for Attack Rolls and Damage Rolls. At character levels 5 and 11, those attacks deal an additional +1 and +2 damage of the weapon's base damage type.</content>
+  <content contentuid="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1">For 10 turns, your non-two-handed melee weapon attacks deal Fire damage and use your chosen spellcasting ability for Attack Rolls and Damage Rolls. At character levels 5 and 11, those attacks deal an additional +1 and +2 Fire damage.</content>
+  <content contentuid="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1">For 10 turns, your non-two-handed melee weapon attacks deal Cold damage and use your chosen spellcasting ability for Attack Rolls and Damage Rolls. At character levels 5 and 11, those attacks deal an additional +1 and +2 Cold damage.</content>
+  <content contentuid="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1">For 10 turns, your non-two-handed melee weapon attacks deal Lightning damage and use your chosen spellcasting ability for Attack Rolls and Damage Rolls. At character levels 5 and 11, those attacks deal an additional +1 and +2 Lightning damage.</content>
+</contentList>

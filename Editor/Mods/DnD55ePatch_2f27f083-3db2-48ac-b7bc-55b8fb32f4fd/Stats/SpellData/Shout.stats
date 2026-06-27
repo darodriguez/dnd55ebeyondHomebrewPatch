@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<stats stat_object_definition_id="9fd4ac7a-fad7-424f-83df-0893eae93c38">
+  <stat_objects>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="0831af91-cc61-4d4d-98d9-24f6e07d50dc"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Weapon;Shout_ArcaneBattlesense_Fire;Shout_ArcaneBattlesense_Cold;Shout_ArcaneBattlesense_Lightning;"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value=""/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h2eab4b7aga937g4a75ga165gf03c28764752" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;"/>
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="a5107e7d-ac5d-4bf3-b22e-9d2c9af67d6d"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Weapon"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_SPELLCASTING,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bea976f2-24e9-4f66-9194-c02efa31b0ba"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Fire"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_SPELLCASTING_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_SPELLCASTING,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="13d0e0c0-93eb-4463-9973-18497d59d434"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Cold"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_SPELLCASTING_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_SPELLCASTING,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="8e8cea3e-9d20-4a0e-9444-4e8ffd7c45e9"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Lightning"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_SPELLCASTING,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="dbca477d-386e-45ee-b9d9-f8594cdbc31b"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence_Weapon;Shout_ArcaneBattlesense_Intelligence_Fire;Shout_ArcaneBattlesense_Intelligence_Cold;Shout_ArcaneBattlesense_Intelligence_Lightning;"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value=""/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he8021664ge7acg467fga20ega3a5817baa0d" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;"/>
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d26fbd5a-6083-4d1b-8df9-d8623eac03cf"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence_Weapon"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_INT,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_INT_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_INT_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_INT_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_INT_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_INT,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1e57da0d-06a4-498d-b634-377a777fa2b8"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence_Fire"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_INT,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_INT_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_INT_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_INT_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_INT_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_INT,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="b99518b6-64e6-4ee7-a21e-1bca9c918728"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence_Cold"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_INT,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_INT_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_INT_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_INT_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_INT_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_INT,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6346f44b-499f-44bc-bba4-4e97074a4d09"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence_Lightning"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Intelligence"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_INT,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_INT,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_INT_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_INT_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_INT_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_INT_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_INT,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e56ada00-dfa3-4148-a512-fc8e912cca4a"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom_Weapon;Shout_ArcaneBattlesense_Wisdom_Fire;Shout_ArcaneBattlesense_Wisdom_Cold;Shout_ArcaneBattlesense_Wisdom_Lightning;"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value=""/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h976bdee3gc0a6g422dgbb0fgc59ccfb60a17" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;"/>
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1f8c1d15-115f-4761-a763-e5a2a4954987"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom_Weapon"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_WIS,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_WIS_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_WIS_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_WIS_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_WIS_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_WIS,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="abf06a80-8f67-46e5-8b18-694b5d824952"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom_Fire"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_WIS,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_WIS_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_WIS_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_WIS_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_WIS_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_WIS,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3ef9bef2-99ad-4ab8-bbf8-1d1cded82fb4"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom_Cold"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_WIS,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_WIS_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_WIS_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_WIS_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_WIS_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_WIS,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="44aa7833-7dd6-41fc-83a7-d21a743553b1"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom_Lightning"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Wisdom"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_WIS,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_WIS,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_WIS_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_WIS_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_WIS_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_WIS_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_WIS,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c2c055a-3e50-4618-90d8-7a3ea90316ed"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma_Weapon;Shout_ArcaneBattlesense_Charisma_Fire;Shout_ArcaneBattlesense_Charisma_Cold;Shout_ArcaneBattlesense_Charisma_Lightning;"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value=""/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h80bf7064g4fd3g4395g98bbg66b550805333" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value="BonusActionPoint:1;"/>
+        <field name="VerbalIntent" type="EnumerationTableFieldDefinition" value="Buff" enumeration_type_name="VerbalIntent" version="1"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;IsLinkedSpellContainer" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ea56ce36-782e-4d98-a64d-2483feee9835"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma_Weapon"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_CHA,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_CHA_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_CHA_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_WEAPON_CHA_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_WEAPON_CHA_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_WEAPON_CHA,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="08cb4b8b-5544-4508-ab63-4b6fc067f847"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma_Fire"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_CHA,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_CHA_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_CHA_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_FIRE_CHA_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_FIRE_CHA_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_FIRE_CHA,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ecefa710-853e-4f9f-8d81-b19bde9dedc8"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma_Cold"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_CHA,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_CHA_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_CHA_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_COLD_CHA_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_COLD_CHA_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_COLD_CHA,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="23548160-e9cb-4035-88ef-3351acdd2679"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma_Lightning"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="SpellContainerID" type="StringTableFieldDefinition" value="Shout_ArcaneBattlesense_Charisma"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_CHA,100,10);IF(HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_CHA,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_CHA_5,100,10);IF(CharacterLevelGreaterThan(4) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_CHA_5,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeMainHand))):ApplyEquipmentStatus(MeleeMainHand,ARCANE_BATTLESENSE_LIGHTNING_CHA_11,100,10);IF(CharacterLevelGreaterThan(10) and HasWeaponProperty(WeaponProperties.Melee,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand)) and not HasWeaponProperty(WeaponProperties.Twohanded,GetItemInEquipmentSlot(EquipmentSlot.MeleeOffHand))):ApplyEquipmentStatus(MeleeOffHand,ARCANE_BATTLESENSE_LIGHTNING_CHA_11,100,10);"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_CHA,100,10);"/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell" enumeration_type_name="SpellFlagList" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="46d0cf28-596c-45a0-bea7-b496a14ebfb1"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_MagicInitiate_ArcaneBattlesense_Intelligence"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_MI_PROXY,100,1);"/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="he8021664ge7acg467fga20ega3a5817baa0d" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;Temporary" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="146d3332-c623-453b-bd41-429d5a17567d"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_MagicInitiate_ArcaneBattlesense_Wisdom"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_MI_PROXY,100,1);"/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h976bdee3gc0a6g422dgbb0fgc59ccfb60a17" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;Temporary" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="e2b117d5-119c-4288-97a2-93ae6c006207"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_MagicInitiate_ArcaneBattlesense_Charisma"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_BladeWard"/>
+        <field name="Level" type="IntegerTableFieldDefinition" value="0"/>
+        <field name="SpellSchool" type="EnumerationTableFieldDefinition" value="Divination" enumeration_type_name="SpellSchool" version="1"/>
+        <field name="SpellProperties" type="StringTableFieldDefinition" value="ApplyStatus(ARCANE_BATTLESENSE_MI_PROXY,100,1);"/>
+        <field name="TargetConditions" type="StringTableFieldDefinition" value="Self()"/>
+        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h80bf7064g4fd3g4395g98bbg66b550805333" version="1"/>
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="hb29481c9gcbc6g4ddeg91fbg87241c4df8f6" version="1"/>
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="DealDamage(1);DealDamage(2)"/>
+        <field name="TooltipStatusApply" type="StringTableFieldDefinition" value=""/>
+        <field name="UseCosts" type="StringTableFieldDefinition" value=""/>
+        <field name="SpellFlags" type="EnumerationListTableFieldDefinition" value="HasSomaticComponent;IsSpell;Temporary" enumeration_type_name="SpellFlagList" version="1"/>
+        <field name="Sheathing" type="EnumerationTableFieldDefinition" value="Sheathed" enumeration_type_name="SpellSheathing" version="1"/>
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="6ddcf53a-250d-4059-9fb7-8591e7229f12"/>
+        <field name="Name" type="NameTableFieldDefinition" value="Shout_MagicInitiate_Wizard_Cantrip"/>
+        <field name="Using" type="BaseClassTableFieldDefinition" value="Shout_MagicInitiate_Wizard_Cantrip"/>
+        <field name="ContainerSpells" type="StringTableFieldDefinition" value="Projectile_AcidSplash;Shout_BladeWard;Target_BoomingBlade_ClassSpell;Target_BurstingSinew;Target_ChillTouch;Target_DancingLights;Projectile_FireBolt;Target_Friends;Target_GreenFlameBlade;Target_Light;Target_MageHand;Target_MindSliver;Target_MinorIllusion;Projectile_PoisonSpray;Shout_Prestidigitation_Light;Shout_Prestidigitation_Dark;Shout_Prestidigitation_Clean;Projectile_RayOfFrost;Target_ShockingGrasp;Shout_SwordBurst;Shout_Thunderclap;Target_TollTheDead;Target_TrueStrike_Melee;Projectile_TrueStrike_Ranged;Target_VengefulBlade;Shout_MagicInitiate_ArcaneBattlesense_Intelligence;Shout_MagicInitiate_ArcaneBattlesense_Wisdom;Shout_MagicInitiate_ArcaneBattlesense_Charisma;"/>
+      </fields>
+    </stat_object>
+  </stat_objects>
+</stats>

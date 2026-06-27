@@ -1,0 +1,217 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Weapon",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Fire",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Cold",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Lightning",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Intelligence_Weapon",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_INT", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Intelligence_Fire",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_INT", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Intelligence_Cold",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_INT", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Intelligence_Lightning",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_INT", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Wisdom_Weapon",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_WIS", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Wisdom_Fire",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_WIS", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Wisdom_Cold",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_WIS", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Wisdom_Lightning",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_WIS", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Charisma_Weapon",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_CHA", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Charisma_Fire",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_CHA", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Charisma_Cold",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_CHA", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_ArcaneBattlesense_Charisma_Lightning",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_CHA", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_MagicInitiate_ArcaneBattlesense_Intelligence",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_INT", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_MagicInitiate_ArcaneBattlesense_Wisdom",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_WIS", -1.0, 1, _Player);
+
+IF
+CastedSpell((CHARACTER)_Player,"Shout_MagicInitiate_ArcaneBattlesense_Charisma",_,_,_)
+AND
+HasActiveStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP_START", 1)
+AND
+HasPassive(_Player,"OriginFeat_MagicInitiate_Wizard",1)
+THEN
+ApplyStatus(_Player, "MAGICINITIATE_WIZARD_CANTRIP", 6.0, 1, _Player);
+OpenMessageBox(_Player, "Magic Initiate (Wizard): You have learned the selected cantrip.");
+ApplyStatus(_Player, "MAGICINITIATE_ARCANEBATTLESENSE_CHA", -1.0, 1, _Player);
+
+EXITSECTION
+
+ENDEXITSECTION
