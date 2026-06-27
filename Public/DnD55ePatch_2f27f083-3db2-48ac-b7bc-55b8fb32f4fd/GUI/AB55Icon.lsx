@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<save>
+    <version major="4" minor="8" revision="0" build="500" />
+    <region id="IconUVList">
+        <node id="root">
+            <children>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ArcaneBattlesense_Purple" />
+                    <attribute id="U1" type="float" value="0.00000000" />
+                    <attribute id="U2" type="float" value="0.25000000" />
+                    <attribute id="V1" type="float" value="0.00000000" />
+                    <attribute id="V2" type="float" value="0.50000000" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ArcaneBattlesense_Weapon" />
+                    <attribute id="U1" type="float" value="0.25000000" />
+                    <attribute id="U2" type="float" value="0.50000000" />
+                    <attribute id="V1" type="float" value="0.00000000" />
+                    <attribute id="V2" type="float" value="0.50000000" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ArcaneBattlesense_Fire" />
+                    <attribute id="U1" type="float" value="0.50000000" />
+                    <attribute id="U2" type="float" value="0.75000000" />
+                    <attribute id="V1" type="float" value="0.00000000" />
+                    <attribute id="V2" type="float" value="0.50000000" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ArcaneBattlesense_Cold" />
+                    <attribute id="U1" type="float" value="0.75000000" />
+                    <attribute id="U2" type="float" value="1.00000000" />
+                    <attribute id="V1" type="float" value="0.00000000" />
+                    <attribute id="V2" type="float" value="0.50000000" />
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ArcaneBattlesense_Lightning" />
+                    <attribute id="U1" type="float" value="0.00000000" />
+                    <attribute id="U2" type="float" value="0.25000000" />
+                    <attribute id="V1" type="float" value="0.50000000" />
+                    <attribute id="V2" type="float" value="1.00000000" />
+                </node>
+            </children>
+        </node>
+    </region>
+    <region id="TextureAtlasInfo">
+        <node id="root">
+            <children>
+                <node id="TextureAtlasIconSize">
+                    <attribute id="Height" type="int32" value="64" />
+                    <attribute id="Width" type="int32" value="64" />
+                </node>
+                <node id="TextureAtlasPath">
+                    <attribute id="Path" type="string" value="Assets/Textures/Icons/AB55.dds" />
+                    <attribute id="UUID" type="FixedString" value="4d7a8c5e-22b4-46f1-a0e7-1bc3d5f6a8c9" />
+                </node>
+                <node id="TextureAtlasTextureSize">
+                    <attribute id="Height" type="int32" value="128" />
+                    <attribute id="Width" type="int32" value="256" />
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

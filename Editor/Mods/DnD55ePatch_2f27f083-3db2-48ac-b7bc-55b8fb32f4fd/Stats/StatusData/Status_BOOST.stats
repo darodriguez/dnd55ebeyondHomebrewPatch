@@ -1,966 +1,966 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <stats stat_object_definition_id="428e2d8b-0e66-4ac2-a4d3-668d1d6a06f1">
-  <stat_objects>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="eaa62cdf-0566-4365-a6f7-b61d4a37f3fc"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="91db6d76-dba9-4ca1-92e3-411667f13d73"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamage(1);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="dc9d437e-b4c7-41be-abd0-e05cf3b4f604"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamage(2);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a19dcbb3-6947-410a-9ac0-0a64127a73cc"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="d91525fb-bb13-4d9f-8d6d-cd22abef1fbb"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="51576cfc-0035-4cc9-b539-4472dba75cac"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="3d426437-ce80-4914-ac06-8b3b33046cf4"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="cad751e1-97de-497b-9bdf-622fec3475c0"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="23d152e5-18ba-462f-aed3-81d1c84016d7"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="99cde90e-a902-45bf-9397-4705768dcd4c"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="af3db204-9a9c-4f5f-a20d-b15237376651"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="65fb5d10-9869-4a7c-b83b-c8816c0117f7"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="9108b6cb-c60b-41ba-b0bc-1521d2adc430"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="06be8c41-40be-4b19-9012-2aba00e084ce"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamage(1);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="38228f28-ecb5-46e9-aa43-9e205b296058"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamage(2);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="6423196a-ddff-4f91-8d2b-409fbd5aaadb"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="ea89b388-92f8-4afb-8cf4-41ac046a915d"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="344ad60e-07ef-40b9-b395-61092550c0a4"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a5bea993-656a-49b8-9d55-6d9bb7bf5847"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="cd86b077-9066-4c9c-bd4a-6410b14f4bc6"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="38dc0ac9-6d77-4e05-a866-0ed10a0a2ed6"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="0e4e13ac-a07b-4789-89db-c27589c21251"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="863c960f-b48b-4657-9407-961e2de1bd40"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="45865bf7-ba95-4f73-b80e-bcae97229a8b"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="c53fc1f2-2ec5-4c0b-9d15-267bde303d6a"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="905357f1-c7b4-4782-b300-57e2d8142179"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamage(1);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="53dc8896-2ddf-4bba-a550-e2e835de42f0"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamage(2);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="11d3c523-f568-410d-b2fe-72b3c050dd0d"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="8abe197c-8ca4-4649-9f93-374ac7323990"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="8aa0d668-1bba-4ada-90cd-058d22049209"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="c44e84aa-914a-47d0-bbfd-8a237b82951e"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="9d3f7012-5924-4210-9f4f-1bc7e88224ba"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="6323be78-00fa-4b5b-8e10-5bb78f0fb7dd"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a4d83b73-1bac-4018-bf9a-417b21edc13f"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="664e8ce4-687a-4986-b1b9-16231263993f"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="efb5f2a0-c998-42c1-9c87-a65a680894fa"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="9f922b5b-80a7-4976-bd4a-c158d141add6"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="1fbc9c81-5d6f-41c8-a748-ffb1ef46e972"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamage(1);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="72c13b4d-c883-441d-8ac1-e97f58ac70e1"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamage(2);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="ee7bcb9d-e8a7-4fd5-a299-10a49b77f75a"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="de0cceb7-b8c3-47f7-9443-8f2c21f30f3f"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="6d2a0bbf-29f5-42a3-91a1-8785c595efb3"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="0bce3de1-f56a-422c-a04c-38e83b76ca3d"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="668051e8-e9e6-410b-adbf-7b0d21551ca6"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="220d3e6f-0c8e-4714-a7a3-a4c0ac1cb366"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="29a10a9c-4a8a-474e-9f38-4db198bacae5"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="1"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="60af0b3a-5119-403c-9024-857eb7d27313"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA_5"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="5"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="39d53bb2-e95d-43a1-8969-ca6dae60de58"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA_11"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE"/>
-        <field name="StackPriority" type="IntegerTableFieldDefinition" value="11"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="158bd4b5-3646-4938-a9af-473cc1075df7"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_MI_PROXY"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_MI_PROXY"/>
-        <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a88291f4-8874-46f7-a487-27c7a54333a0"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="737cb3d8-4356-43b0-899b-9ba88b2f3bd4"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="39339860-e1e5-4c25-91bf-29ce7d25cdfa"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="56df8d1f-9f87-44f6-86b0-cf1a5a09a082"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_SPELLCASTING"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="9703741e-74cd-42ea-aef2-fda3363e1624"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="bda4388d-9129-4dc5-8676-286fe125f330"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="4f03d6fa-1d0d-4f5c-aa16-3093ddf226ab"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="02f18e7d-7302-4012-9057-1a66804d073b"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_INT"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="c11e3ea1-7ef3-48b2-bd5a-c6022f33704f"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="b46cf83e-50de-4c0b-8078-3470dec277b3"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="4599dd74-49a7-44c0-b3c2-e687a8f882d0"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="a18f2407-e813-4d53-950d-6a17ae7825c8"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_WIS"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="241d576a-849d-4b9f-8ccb-bd383f01c947"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="b66b1df0-7a90-4f09-a0cd-35fa2b457c09"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="8d3010b2-c9f5-4a57-9242-0b94e97b8dd2"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="cbc10386-3f10-44dc-8bc5-97a502f1af5e"/>
-        <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_CHA"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1"/>
-        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1"/>
-        <field name="Icon" type="StringTableFieldDefinition" value="Spell_Divination_TrueStrike"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE"/>
-        <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="4fc7e71a-d1ea-4c41-b2b7-2f2407f4b4cf"/>
-        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE"/>
-        <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense);"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="8d4a1729-aeb3-47c6-8292-02dfb0885b00"/>
-        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_INT"/>
-        <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_INT"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Intelligence);"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="57ac92dd-d244-4b92-8d41-497063e5a9fd"/>
-        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_WIS"/>
-        <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_WIS"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Wisdom);"/>
-      </fields>
-    </stat_object>
-    <stat_object is_substat="false">
-      <fields>
-        <field name="UUID" type="IdTableFieldDefinition" value="d64c3ec9-857c-45ab-a2f3-1649c62ba24d"/>
-        <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_CHA"/>
-        <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH"/>
-        <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1"/>
-        <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_CHA"/>
-        <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Charisma);"/>
-      </fields>
-    </stat_object>
-  </stat_objects>
+    <stat_objects>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="eaa62cdf-0566-4365-a6f7-b61d4a37f3fc" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="91db6d76-dba9-4ca1-92e3-411667f13d73" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamage(1);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="dc9d437e-b4c7-41be-abd0-e05cf3b4f604" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_SPELLCASTING_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamage(2);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="a19dcbb3-6947-410a-9ac0-0a64127a73cc" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="d91525fb-bb13-4d9f-8d6d-cd22abef1fbb" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="51576cfc-0035-4cc9-b539-4472dba75cac" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_SPELLCASTING_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="3d426437-ce80-4914-ac06-8b3b33046cf4" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="cad751e1-97de-497b-9bdf-622fec3475c0" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="23d152e5-18ba-462f-aed3-81d1c84016d7" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_SPELLCASTING_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="99cde90e-a902-45bf-9397-4705768dcd4c" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="af3db204-9a9c-4f5f-a20d-b15237376651" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="65fb5d10-9869-4a7c-b83b-c8816c0117f7" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_SPELLCASTING_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(SpellCastingAbility);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="9108b6cb-c60b-41ba-b0bc-1521d2adc430" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="06be8c41-40be-4b19-9012-2aba00e084ce" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamage(1);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="38228f28-ecb5-46e9-aa43-9e205b296058" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_INT_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamage(2);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="6423196a-ddff-4f91-8d2b-409fbd5aaadb" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="ea89b388-92f8-4afb-8cf4-41ac046a915d" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="344ad60e-07ef-40b9-b395-61092550c0a4" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_INT_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="a5bea993-656a-49b8-9d55-6d9bb7bf5847" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="cd86b077-9066-4c9c-bd4a-6410b14f4bc6" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="38dc0ac9-6d77-4e05-a866-0ed10a0a2ed6" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_INT_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="0e4e13ac-a07b-4789-89db-c27589c21251" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="863c960f-b48b-4657-9407-961e2de1bd40" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="45865bf7-ba95-4f73-b80e-bcae97229a8b" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_INT_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Intelligence);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="c53fc1f2-2ec5-4c0b-9d15-267bde303d6a" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="905357f1-c7b4-4782-b300-57e2d8142179" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamage(1);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="53dc8896-2ddf-4bba-a550-e2e835de42f0" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_WIS_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamage(2);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="11d3c523-f568-410d-b2fe-72b3c050dd0d" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="8abe197c-8ca4-4649-9f93-374ac7323990" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="8aa0d668-1bba-4ada-90cd-058d22049209" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_WIS_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="c44e84aa-914a-47d0-bbfd-8a237b82951e" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="9d3f7012-5924-4210-9f4f-1bc7e88224ba" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="6323be78-00fa-4b5b-8e10-5bb78f0fb7dd" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_WIS_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="a4d83b73-1bac-4018-bf9a-417b21edc13f" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="664e8ce4-687a-4986-b1b9-16231263993f" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="efb5f2a0-c998-42c1-9c87-a65a680894fa" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_WIS_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Wisdom);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="9f922b5b-80a7-4976-bd4a-c158d141add6" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="1fbc9c81-5d6f-41c8-a748-ffb1ef46e972" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamage(1);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="72c13b4d-c883-441d-8ac1-e97f58ac70e1" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_WEAPON_CHA_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamage(2);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="ee7bcb9d-e8a7-4fd5-a299-10a49b77f75a" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="de0cceb7-b8c3-47f7-9443-8f2c21f30f3f" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);WeaponDamage(1,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="6d2a0bbf-29f5-42a3-91a1-8785c595efb3" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_FIRE_CHA_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Fire);WeaponDamage(2,Fire);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="0bce3de1-f56a-422c-a04c-38e83b76ca3d" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="668051e8-e9e6-410b-adbf-7b0d21551ca6" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);WeaponDamage(1,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="220d3e6f-0c8e-4714-a7a3-a4c0ac1cb366" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_COLD_CHA_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Cold);WeaponDamage(2,Cold);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="29a10a9c-4a8a-474e-9f38-4db198bacae5" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="1" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="60af0b3a-5119-403c-9024-857eb7d27313" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA_5" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="5" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);WeaponDamage(1,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="39d53bb2-e95d-43a1-8969-ca6dae60de58" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_LIGHTNING_CHA_11" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e16034cge941g41b9g9ac3gc12f3e43b353" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE" />
+                <field name="StackPriority" type="IntegerTableFieldDefinition" value="11" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="WeaponProperty(Magical);WeaponAttackRollAbilityOverride(Charisma);WeaponDamageTypeOverride(Lightning);WeaponDamage(2,Lightning);" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="158bd4b5-3646-4938-a9af-473cc1075df7" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_MI_PROXY" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_MI_PROXY" />
+                <field name="StatusPropertyFlags" type="EnumerationListTableFieldDefinition" value="DisableOverhead;DisableCombatlog;DisablePortraitIndicator" enumeration_type_name="StatusPropertyFlags" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="a88291f4-8874-46f7-a487-27c7a54333a0" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="737cb3d8-4356-43b0-899b-9ba88b2f3bd4" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="39339860-e1e5-4c25-91bf-29ce7d25cdfa" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="56df8d1f-9f87-44f6-86b0-cf1a5a09a082" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_SPELLCASTING" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="9703741e-74cd-42ea-aef2-fda3363e1624" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="bda4388d-9129-4dc5-8676-286fe125f330" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="4f03d6fa-1d0d-4f5c-aa16-3093ddf226ab" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="02f18e7d-7302-4012-9057-1a66804d073b" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_INT" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="c11e3ea1-7ef3-48b2-bd5a-c6022f33704f" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="b46cf83e-50de-4c0b-8078-3470dec277b3" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="4599dd74-49a7-44c0-b3c2-e687a8f882d0" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="a18f2407-e813-4d53-950d-6a17ae7825c8" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_WIS" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="241d576a-849d-4b9f-8ccb-bd383f01c947" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_WEAPON_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h02e07d32g6210g429agbad4ge697d9f5a4c4" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h79a73792g2ed4g440cg9daag219da249cced" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Weapon" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="b66b1df0-7a90-4f09-a0cd-35fa2b457c09" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_FIRE_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0e8e7878g1d46g4865gb119g47c3bf019d62" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="heaa46648g07adg44b4g91b1g5828b4c56da2" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Fire" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="8d3010b2-c9f5-4a57-9242-0b94e97b8dd2" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_COLD_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="hbd614b82gdc7cg4901ga90fga0c32b3b56d7" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h1f3fd0c9g038dg4c0eg8c6ag8e65745094cc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Cold" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="cbc10386-3f10-44dc-8bc5-97a502f1af5e" />
+                <field name="Name" type="NameTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE_LIGHTNING_CHA" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h36d24c72g238bg409egbc89gcd7dac3a9a12" version="1" />
+                <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h03c6f7e7g8644g4b37g848dg0b07081b3ecc" version="1" />
+                <field name="Icon" type="StringTableFieldDefinition" value="ArcaneBattlesense_Lightning" />
+                <field name="StackId" type="StringTableFieldDefinition" value="ARCANE_BATTLESENSE_VISIBLE" />
+                <field name="StackType" type="EnumerationTableFieldDefinition" value="Overwrite" enumeration_type_name="StackType" version="1" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="4fc7e71a-d1ea-4c41-b2b7-2f2407f4b4cf" />
+                <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE" />
+                <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense);" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="8d4a1729-aeb3-47c6-8292-02dfb0885b00" />
+                <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_INT" />
+                <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_INT" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Intelligence);" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="57ac92dd-d244-4b92-8d41-497063e5a9fd" />
+                <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_WIS" />
+                <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_WIS" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Wisdom);" />
+            </fields>
+        </stat_object>
+        <stat_object is_substat="false">
+            <fields>
+                <field name="UUID" type="IdTableFieldDefinition" value="d64c3ec9-857c-45ab-a2f3-1649c62ba24d" />
+                <field name="Name" type="NameTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_CHA" />
+                <field name="Using" type="BaseClassTableFieldDefinition" value="MAGICINITIATE_ACIDSPLASH" />
+                <field name="StatusType" type="EnumerationTableFieldDefinition" value="BOOST" enumeration_type_name="StatusType" version="1" />
+                <field name="StackId" type="StringTableFieldDefinition" value="MAGICINITIATE_ARCANEBATTLESENSE_CHA" />
+                <field name="Boosts" type="StringTableFieldDefinition" value="UnlockSpell(Shout_ArcaneBattlesense_Charisma);" />
+            </fields>
+        </stat_object>
+    </stat_objects>
 </stats>
